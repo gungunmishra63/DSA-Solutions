@@ -13,6 +13,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0027-remove-element) |
 | [0200-number-of-islands](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
@@ -61,6 +62,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0027-remove-element) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Binary Search
 |  |
