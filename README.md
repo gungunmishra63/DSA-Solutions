@@ -11,6 +11,7 @@
 ## Array
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -83,6 +84,7 @@
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0547-number-of-provinces) |
@@ -91,12 +93,14 @@
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gungunmishra63/DSA-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gungunmishra63/DSA-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
@@ -104,4 +108,8 @@
 | ------- |
 | [0547-number-of-provinces](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gungunmishra63/DSA-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
