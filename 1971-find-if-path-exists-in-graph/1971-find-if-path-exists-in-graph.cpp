@@ -1,28 +1,35 @@
 class Solution {
 public:
-    void dfs(int node, vector<vector<int>>& adj, vector<int>& vis) {
-        vis[node] = 1;
-
-        for (int nei : adj[node]) {
-            if (!vis[nei])
-                dfs(nei, adj, vis);
-        }
-    }
-
     bool validPath(int n, vector<vector<int>>& edges, int source, int destination) {
 
         vector<vector<int>> adj(n);
 
-        // Build adjacency list
         for (auto &e : edges) {
             adj[e[0]].push_back(e[1]);
             adj[e[1]].push_back(e[0]);
         }
 
         vector<int> vis(n, 0);
+        queue<int> q;
 
-        dfs(source, adj, vis);
+        q.push(source);
+        vis[source] = 1;
 
-        return vis[destination];
+        while (!q.empty()) {
+            int node = q.front();
+            q.pop();
+
+            if (node == destination)
+                return true;
+
+            for (int nei : adj[node]) {
+                if (!vis[nei]) {
+                    vis[nei] = 1;
+                    q.push(nei);
+                }
+            }
+        }
+
+        return false;
     }
 };
