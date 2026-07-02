@@ -11,6 +11,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0001-two-sum) |
 | [0200-number-of-islands](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
@@ -38,6 +39,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0001-two-sum) |
 | [0347-top-k-frequent-elements](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/gungunmishra63/DSA-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
