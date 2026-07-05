@@ -15,6 +15,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0053-maximum-subarray) |
+| [0088-merge-sorted-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0200-number-of-islands](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -30,6 +31,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
@@ -69,6 +71,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0088-merge-sorted-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Binary Search
 |  |
