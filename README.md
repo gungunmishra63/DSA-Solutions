@@ -22,6 +22,7 @@
 | [0200-number-of-islands](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Divide and Conquer
@@ -38,6 +39,7 @@
 | [0169-majority-element](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -55,6 +57,7 @@
 | [0001-two-sum](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/gungunmishra63/DSA-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -83,10 +86,12 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0268-missing-number) |
 ## Tree
 |  |
 | ------- |
@@ -142,4 +147,5 @@
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/gungunmishra63/DSA-Solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
