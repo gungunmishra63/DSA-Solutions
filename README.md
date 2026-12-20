@@ -1,4 +1,36 @@
-# DSA-Solutions
+<div align="center">
+
+# 💻 Data Structures & Algorithms — LeetCode Solutions
+
+![LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+![Language](https://img.shields.io/badge/Focus-Problem%20Solving-2563EB?style=for-the-badge)
+![Topics](https://img.shields.io/badge/Topics-Arrays%20%7C%20Strings%20%7C%20Trees%20%7C%20Graphs-16A34A?style=for-the-badge)
+
+**A growing collection of coding problem solutions, organized by LeetCode topic.**
+
+[View repository](https://github.com/gungunmishra63/DSA-Solutions) · [Browse solutions](https://github.com/gungunmishra63/DSA-Solutions/tree/master)
+
+</div>
+
+---
+
+## 📚 About this repository
+
+This repository contains solutions to LeetCode practice problems. The topic index below is maintained by LeetCode's topic-sync markers; new synced problems can appear there as the collection grows.
+
+### Topics represented
+
+- Arrays, strings and hash tables
+- Sorting, heaps and divide and conquer
+- Binary search and bit manipulation
+- Trees and binary trees
+- Graph traversal, BFS, DFS and Union-Find
+- Dynamic programming and mathematics
+
+> The topic index below is generated/maintained separately. Individual problem folders contain the corresponding solution files.
+
+---
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## String
